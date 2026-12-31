@@ -1,0 +1,14 @@
+Starting: Intent { cmp=io.github.japprendslecoran.app/.LauncherActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.japprendslecoran.app/.LauncherActivity
+TotalTime: 1573
+WaitTime: 1724
+Complete
+Starting: Intent { cmp=io.github.japprendslecoran.app/.LauncherActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.japprendslecoran.app/.LauncherActivity
+TotalTime: 1351
+WaitTime: 1433
+Complete

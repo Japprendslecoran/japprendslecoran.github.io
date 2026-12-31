@@ -1,0 +1,5 @@
+1-apres-5s     topResumedActivity=ActivityRecord{fcef696 u0 com.android.chrome/com.google.android.apps.chrome.IntentDispatcher t8}
+2-apres-30s     topResumedActivity=ActivityRecord{5ddd6ad u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t8}
+3-reouverture     topResumedActivity=ActivityRecord{5ddd6ad u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t8}
+4-apres-fermeture-complete     topResumedActivity=ActivityRecord{d98646e u0 com.android.chrome/org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity t9}
+5-sans-chrome     topResumedActivity=ActivityRecord{9853923 u0 io.github.japprendslecoran.app/.LauncherActivity t10}
