@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.japprendslecoran.app",
+      "sha256_cert_fingerprints": ["FA:A0:99:0A:2C:34:AC:DB:AE:3F:47:CB:2F:07:A7:D6:38:B2:26:52:B7:2E:A2:73:A2:4C:38:E6:4C:92:71:5D"]
+    }
+  }
+]
