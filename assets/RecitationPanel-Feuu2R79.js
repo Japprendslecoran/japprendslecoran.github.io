@@ -1,4 +1,4 @@
-import{c as mt,m as ht,r as x,X as It,aK as zt,ay as Ft,S as pt,aw as Re,n as $t,o as Dt,s as Ye,as as Qe,j as e,g as de,D as ft,I as et,v as xt,w as Ot,B as A,L as gt,U as Vt,V as Pt,T as Ce,e as I}from"./index-BeGPVNsu.js";import{j as qt,u as Ut,a as Bt,b as _t,V as tt,S as Ae,M as Kt,R as Ht,P as Jt,d as Gt,t as Wt,T as Zt}from"./MushafPage-eHR9syQG.js";import{t as Xt,c as Yt,S as Qt,a as es}from"./share-5Fn9k2SP.js";import{M as st,U as ts}from"./undo-2-w1QCBcFU.js";/**
+import{c as mt,m as ht,r as x,X as It,aK as zt,ay as Ft,S as pt,aw as Re,n as $t,o as Dt,s as Ye,as as Qe,j as e,g as de,D as ft,I as et,v as xt,w as Ot,B as A,L as gt,U as Vt,V as Pt,T as Ce,e as I}from"./index-BLnCWy-r.js";import{j as qt,u as Ut,a as Bt,b as _t,V as tt,S as Ae,M as Kt,R as Ht,P as Jt,d as Gt,t as Wt,T as Zt}from"./MushafPage-CkW3b7oS.js";import{t as Xt,c as Yt,S as Qt,a as es}from"./share-2w47gNGI.js";import{M as st,U as ts}from"./undo-2-F8izHhH_.js";/**
  * @license lucide-react v0.475.0 - ISC
  *
  * This source code is licensed under the ISC license.
